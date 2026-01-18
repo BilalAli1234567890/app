@@ -1,0 +1,166 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "L'Essence Noire",
+      "archetype": "Jewel & Luxury",
+      "emotional_tone": "Mysterious, Expensive, Bespoke, Cinematic",
+      "theme_mode": "dark"
+    },
+    "typography": {
+      "font_family": {
+        "heading": "Cinzel, serif",
+        "body": "Manrope, sans-serif",
+        "accent": "Playfair Display, serif"
+      },
+      "scale": {
+        "h1": "text-5xl md:text-7xl font-bold tracking-tight leading-none",
+        "h2": "text-4xl md:text-5xl font-semibold tracking-tight",
+        "h3": "text-2xl md:text-3xl font-medium tracking-wide",
+        "body_lg": "text-lg md:text-xl leading-relaxed text-muted-foreground",
+        "body_base": "text-base leading-relaxed text-muted-foreground",
+        "caption": "text-xs uppercase tracking-[0.2em] text-muted-foreground/70"
+      },
+      "imports": [
+        "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Manrope:wght@200;300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      ]
+    },
+    "colors": {
+      "palette": {
+        "background": "#02040a",
+        "foreground": "#f8fafc",
+        "card": "#0a0f1a",
+        "card_foreground": "#f8fafc",
+        "popover": "#05080f",
+        "popover_foreground": "#f8fafc",
+        "primary": "#D4AF37",
+        "primary_foreground": "#02040a",
+        "secondary": "#0F5C69",
+        "secondary_foreground": "#f8fafc",
+        "muted": "#1e293b",
+        "muted_foreground": "#94a3b8",
+        "accent": "#1e293b",
+        "accent_foreground": "#f8fafc",
+        "destructive": "#7f1d1d",
+        "destructive_foreground": "#f8fafc",
+        "border": "#1e293b",
+        "input": "#1e293b",
+        "ring": "#D4AF37"
+      },
+      "gradients": {
+        "gold_rush": "linear-gradient(135deg, #D4AF37 0%, #F2D06B 50%, #B08D26 100%)",
+        "midnight_bloom": "linear-gradient(to bottom, rgba(2,4,10,0) 0%, #02040a 100%)",
+        "glass_surface": "linear-gradient(145deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.01) 100%)"
+      }
+    },
+    "spacing": {
+      "container_padding": "px-6 md:px-12 lg:px-24",
+      "section_gap": "py-24 md:py-32",
+      "element_gap": "gap-6 md:gap-12"
+    },
+    "visual_enhancers": {
+      "radius": "0px",
+      "glassmorphism": "backdrop-blur-xl bg-black/40 border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.2)]",
+      "borders": "border border-white/10",
+      "shadows": {
+        "glow": "0 0 20px rgba(212, 175, 55, 0.15)",
+        "deep": "0 20px 40px rgba(0,0,0,0.4)"
+      },
+      "animations": {
+        "hover_lift": "transition-all duration-500 ease-out hover:-translate-y-1 hover:shadow-lg",
+        "fade_in": "animate-in fade-in duration-700",
+        "slide_up": "animate-in slide-in-from-bottom-8 duration-700"
+      }
+    }
+  },
+  "layout_strategies": {
+    "marketing": {
+      "grid_type": "tetris",
+      "description": "Asymmetric grid with large hero visuals and overlapping text. Use 'col-span-full md:col-span-8' for hero images.",
+      "rules": [
+        "Never center text by default.",
+        "Use negative space (gap-12+) to create luxury feel.",
+        "Overlay text on images with proper 'midnight_bloom' gradient for readability."
+      ]
+    },
+    "dashboard": {
+      "grid_type": "dense",
+      "description": "High density grid for admin/profile. Use 'grid-cols-1 md:grid-cols-3 lg:grid-cols-4'.",
+      "rules": [
+        "Use glassmorphism cards for widgets.",
+        "Keep spacing tight (gap-4).",
+        "Use gold accents only for active states/KPIs."
+      ]
+    },
+    "builder": {
+      "type": "split_screen",
+      "description": "Left side: Immersive 3D/Image preview. Right side: Interactive controls.",
+      "rules": [
+        "Preview area must be sticky on desktop.",
+        "Controls must use custom styled radio/checkbox inputs (no native browser inputs)."
+      ]
+    }
+  },
+  "component_rules": {
+    "buttons": {
+      "primary": "bg-[#D4AF37] text-black hover:bg-[#F2D06B] font-cinzel font-bold tracking-wider uppercase rounded-none px-8 py-6 transition-all duration-300",
+      "secondary": "bg-transparent border border-[#D4AF37]/50 text-[#D4AF37] hover:bg-[#D4AF37]/10 font-cinzel tracking-wider uppercase rounded-none px-8 py-6",
+      "ghost": "text-white/70 hover:text-[#D4AF37] hover:bg-transparent font-manrope tracking-wide"
+    },
+    "cards": {
+      "product": "group relative overflow-hidden bg-transparent border border-white/5 hover:border-[#D4AF37]/30 transition-colors duration-500",
+      "feature": "p-8 bg-white/5 backdrop-blur-md border border-white/10 hover:bg-white/10 transition-all duration-500"
+    },
+    "inputs": {
+      "style": "bg-black/20 border-white/10 focus:border-[#D4AF37] focus:ring-1 focus:ring-[#D4AF37] text-white placeholder:text-white/30 rounded-none h-12"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_main": "https://images.unsplash.com/photo-1760860992203-85ca32536788?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBwZXJmdW1lJTIwYm90dGxlJTIwY2luZW1hdGljJTIwbGlnaHRpbmclMjBkYXJrJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3Njg3Mjg1Nzd8MA&ixlib=rb-4.1.0&q=85",
+      "product_collection": [
+        "https://images.unsplash.com/photo-1672848700906-2b8ca62639e4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwyfHxwZXJmdW1lJTIwaW5ncmVkaWVudHMlMjByb3NlJTIwb3VkJTIwc2FuZGFsd29vZCUyMGFydGlzdGljfGVufDB8fHx8MTc2ODcyODU3OXww&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1737424065216-bc51dd626175?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwzfHxlbXB0eSUyMGx1eHVyeSUyMHBlcmZ1bWUlMjBib3R0bGUlMjBnbGFzcyUyMHNpbGhvdWV0dGV8ZW58MHx8fHwxNzY4NzI4NTkyfDA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1519761192872-d8496d4ccaaf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHw0fHxlbXB0eSUyMGx1eHVyeSUyMHBlcmZ1bWUlMjBib3R0bGUlMjBnbGFzcyUyMHNpbGhvdWV0dGV8ZW58MHx8fHwxNzY4NzI4NTkyfDA&ixlib=rb-4.1.0&q=85"
+      ],
+      "ingredients": [
+        "https://images.unsplash.com/photo-1587258432421-d4cec585fb16?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwxfHxwZXJmdW1lJTIwaW5ncmVkaWVudHMlMjByb3NlJTIwb3VkJTIwc2FuZGFsd29vZCUyMGFydGlzdGljfGVufDB8fHx8MTc2ODcyODU3OXww&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1713998525908-69c60daae07d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwzfHxwZXJmdW1lJTIwaW5ncmVkaWVudHMlMjByb3NlJTIwb3VkJTIwc2FuZGFsd29vZCUyMGFydGlzdGljfGVufDB8fHx8MTc2ODcyODU3OXww&ixlib=rb-4.1.0&q=85"
+      ],
+      "vip_lifestyle": [
+        "https://images.unsplash.com/photo-1765229281761-3d51c3c7a8fe?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjB2aXAlMjBwYXJ0eSUyMG5pZ2h0JTIwZmFzaGlvbiUyMGVsZWdhbnR8ZW58MHx8fHwxNzY4NzI4NTk5fDA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1765229278873-edd7918dd31d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjB2aXAlMjBwYXJ0eSUyMG5pZ2h0JTIwZmFzaGlvbiUyMGVsZWdhbnR8ZW58MHx8fHwxNzY4NzI4NTk5fDA&ixlib=rb-4.1.0&q=85"
+      ],
+      "textures": [
+        "https://images.unsplash.com/photo-1684952618317-07377f793d98?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwzfHxnb2xkJTIwZHVzdCUyMHRleHR1cmUlMjBibGFjayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzY4NzI4NTk5fDA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1664939982461-0ba80297f44e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHw0fHxnb2xkJTIwZHVzdCUyMHRleHR1cmUlMjBibGFjayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzY4NzI4NTk5fDA&ixlib=rb-4.1.0&q=85"
+      ]
+    },
+    "icons": "lucide-react"
+  },
+  "instructions_to_main_agent": {
+    "general": [
+      "Implement the 'Jewel & Luxury' archetype strictly.",
+      "Use the provided image URLs for specific sections. Do not use placeholders.",
+      "Ensure all interactive elements have 'data-testid' attributes.",
+      "Use 'sonner' for toasts and 'lucide-react' for icons.",
+      "For the Custom Builder, use a step-by-step wizard layout with the 'split_screen' strategy.",
+      "VIP section must feel distinct - use more gold/bronze accents there."
+    ],
+    "tailwind_overrides": [
+      "Update 'tailwind.config.js' to include the custom colors and fonts.",
+      "Ensure 'darkMode' is set to 'class' and default theme is dark.",
+      "Add 'Cinzel' and 'Manrope' to the font family config."
+    ],
+    "accessibility": [
+      "Ensure gold text on black background meets contrast ratios (use lighter gold #F2D06B for text if needed).",
+      "All images must have descriptive alt text."
+    ]
+  },
+  "universal_guidelines": [
+    "Do not use generic centered layouts.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable."
+  ]
+}
